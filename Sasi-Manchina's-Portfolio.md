@@ -1,5 +1,3 @@
-Sasi Manchina's Portfolio 
-
 # Bhavani Krishna Veni(Sasi) Manchina
 
 +91 9553234023 | [Gmail](Sasimanchina@gmail.com) | [LinkedIn](https://www.linkedin.com/in/manchina-bhavani-krishna-veni-62b6b0279/) | [Git](https://github.com/sasimanchina7)
@@ -104,11 +102,11 @@ Azure Data Scientist Associate (DP-100)
 
 ## PROJECTS
 
-WEB-APP EXTENSION ON STOCK PURCHASE USING AI/DL MODELS AND RECOMMENDATION SYSTEMS              09/2022 -06/2024
+### WEB-APP EXTENSION ON STOCK PURCHASE USING AI/DL MODELS AND RECOMMENDATION SYSTEMS              09/2022 -06/2024
 Teesside University
 Project Description: WEB-APP EXTENSION ON STOCK PURCHASE USING AI/DL MODELS AND RECOMMENDATION SYSTEMS.
 Client: Think Pacific
-Data: Yahoo finance Exported Real Time Data 
+Data: **Yahoo finance Exported Real Time Data **
 
 This work on stock buy prediction has demonstrated how important it is to evaluate historical stock data
 and identify trends that could impact future price movements using the most advanced machine
